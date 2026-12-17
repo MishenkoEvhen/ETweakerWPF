@@ -1,6 +1,6 @@
 <div align="center">
 
-# ⚡ System Tweaker Pro
+# ⚡ ETweakerWPF Pro
 
 **A modern, lightweight Windows 11/10 system tweaker built with C# and WPF on .NET 11.**
 
