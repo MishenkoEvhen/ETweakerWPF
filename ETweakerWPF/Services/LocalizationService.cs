@@ -91,7 +91,42 @@ public sealed class LocalizationService : INotifyPropertyChanged
             ["TwChkdskTitle"] = "Установить тайм-аут для Chkdsk на 1 минуту",
             ["TwChkdskDesc"] = "Время ожидания перед проверкой диска при загрузке (60 сек)",
             ["TwClipTitle"] = "Включить буфер обмена",
-            ["TwClipDesc"] = "Активирует историю буфера обмена (вызов на Win + V)"
+            ["TwClipDesc"] = "Активирует историю буфера обмена (вызов на Win + V)",
+            // [AppLanguage.Ru]
+            // UWP Приложения
+            ["UwpDescFormat"] = "Пакет: {0} (отметьте УДАЛ для удаления)",
+            ["UwpBingNews"] = "Bing News (Новости)",
+            ["UwpBingWeather"] = "Bing Weather (Погода)",
+            ["UwpCortana"] = "Cortana",
+            ["UwpClipchamp"] = "Clipchamp (Видеоредактор)",
+            ["UwpGetHelp"] = "Get Help (Техподдержка)",
+            ["UwpTips"] = "Microsoft Tips (Советы)",
+            ["UwpSolitaire"] = "Solitaire Collection",
+            ["UwpFeedback"] = "Feedback Hub (Отзывы)",
+            ["UwpXbox"] = "Xbox App",
+            ["UwpYourPhone"] = "Your Phone (Связь с телефоном)",
+
+            // Система
+            ["TwTelemetryTitle"] = "Отключить телеметрию Windows",
+            ["TwTelemetryDesc"] = "Останавливает службу DiagTrack и сбор данных",
+            ["TwIndexingTitle"] = "Отключить индексацию поиска",
+            ["TwIndexingDesc"] = "Снижает постоянную нагрузку на SSD/HDD",
+            ["TwHighPerfTitle"] = "Высокая производительность",
+            ["TwHighPerfDesc"] = "Активирует скрытую схему электропитания",
+
+            // Игры и UI
+            ["TwGameBarTitle"] = "Отключить Xbox Game Bar",
+            ["TwGameBarDesc"] = "Убирает фоновый оверлей для экономии ОЗУ",
+            ["TwTransparencyTitle"] = "Отключить прозрачность окон",
+            ["TwTransparencyDesc"] = "Ускоряет отклик интерфейса Windows",
+            ["TwMenuDelayTitle"] = "Уменьшить задержку меню",
+            ["TwMenuDelayDesc"] = "Меняет MenuShowDelay на 0 мс в реестре",
+
+            // Очистка
+            ["TwCleanTempTitle"] = "Очистить папку %TEMP%",
+            ["TwCleanTempDesc"] = "Удаляет временные файлы системы",
+            ["TwCleanUpdateTitle"] = "Очистить кэш обновлений",
+            ["TwCleanUpdateDesc"] = "Освобождает место в SoftwareDistribution"
         },
 
         [AppLanguage.Uk] = new()
@@ -145,7 +180,42 @@ public sealed class LocalizationService : INotifyPropertyChanged
             ["TwChkdskTitle"] = "Встановити тайм-аут для Chkdsk на 1 хвилину",
             ["TwChkdskDesc"] = "Час очікування перед перевіркою диска при завантаженні (60 сек)",
             ["TwClipTitle"] = "Увімкнути буфер обміну",
-            ["TwClipDesc"] = "Активує історію буфера обміну (виклик на Win + V)"
+            ["TwClipDesc"] = "Активує історію буфера обміну (виклик на Win + V)",
+            // [AppLanguage.Uk]
+            // UWP Програми
+            ["UwpDescFormat"] = "Пакет: {0} (позначте ВИДАЛ для видалення)",
+            ["UwpBingNews"] = "Bing News (Новини)",
+            ["UwpBingWeather"] = "Bing Weather (Погода)",
+            ["UwpCortana"] = "Cortana",
+            ["UwpClipchamp"] = "Clipchamp (Відеоредактор)",
+            ["UwpGetHelp"] = "Get Help (Техпідтримка)",
+            ["UwpTips"] = "Microsoft Tips (Поради)",
+            ["UwpSolitaire"] = "Solitaire Collection",
+            ["UwpFeedback"] = "Feedback Hub (Відгуки)",
+            ["UwpXbox"] = "Xbox App",
+            ["UwpYourPhone"] = "Your Phone (Зв'язок із телефоном)",
+
+            // Система
+            ["TwTelemetryTitle"] = "Вимкнути телеметрію Windows",
+            ["TwTelemetryDesc"] = "Зупиняє службу DiagTrack та збір даних",
+            ["TwIndexingTitle"] = "Вимкнути індексацію пошуку",
+            ["TwIndexingDesc"] = "Знижує постійне навантаження на SSD/HDD",
+            ["TwHighPerfTitle"] = "Висока продуктивність",
+            ["TwHighPerfDesc"] = "Активує приховану схему електроживлення",
+
+            // Ігри та UI
+            ["TwGameBarTitle"] = "Вимкнути Xbox Game Bar",
+            ["TwGameBarDesc"] = "Прибирає фоновий оверлей для економії ОЗП",
+            ["TwTransparencyTitle"] = "Вимкнути прозорість вікон",
+            ["TwTransparencyDesc"] = "Прискорює відгук інтерфейсу Windows",
+            ["TwMenuDelayTitle"] = "Зменшити затримку меню",
+            ["TwMenuDelayDesc"] = "Змінює MenuShowDelay на 0 мс у реєстрі",
+
+            // Очищення
+            ["TwCleanTempTitle"] = "Очистити папку %TEMP%",
+            ["TwCleanTempDesc"] = "Видаляє тимчасові файли системи",
+            ["TwCleanUpdateTitle"] = "Очистити кеш оновлень",
+            ["TwCleanUpdateDesc"] = "Звільняє місце у SoftwareDistribution"
         },
 
         [AppLanguage.En] = new()
@@ -199,7 +269,42 @@ public sealed class LocalizationService : INotifyPropertyChanged
             ["TwChkdskTitle"] = "Set Chkdsk timeout to 1 minute",
             ["TwChkdskDesc"] = "Wait time before disk check on boot (60 seconds)",
             ["TwClipTitle"] = "Enable Clipboard History",
-            ["TwClipDesc"] = "Turns on clipboard history (press Win + V)"
+            ["TwClipDesc"] = "Turns on clipboard history (press Win + V)",
+            // [AppLanguage.En]
+            // UWP Apps
+            ["UwpDescFormat"] = "Package: {0} (toggle DEL to uninstall)",
+            ["UwpBingNews"] = "Bing News",
+            ["UwpBingWeather"] = "Bing Weather",
+            ["UwpCortana"] = "Cortana",
+            ["UwpClipchamp"] = "Clipchamp (Video Editor)",
+            ["UwpGetHelp"] = "Get Help (Support)",
+            ["UwpTips"] = "Microsoft Tips",
+            ["UwpSolitaire"] = "Solitaire Collection",
+            ["UwpFeedback"] = "Feedback Hub",
+            ["UwpXbox"] = "Xbox App",
+            ["UwpYourPhone"] = "Your Phone (Phone Link)",
+
+            // System
+            ["TwTelemetryTitle"] = "Disable Windows Telemetry",
+            ["TwTelemetryDesc"] = "Stops DiagTrack service and data collection",
+            ["TwIndexingTitle"] = "Disable Search Indexing",
+            ["TwIndexingDesc"] = "Reduces constant load on SSD/HDD",
+            ["TwHighPerfTitle"] = "High Performance Power Plan",
+            ["TwHighPerfDesc"] = "Activates the hidden Ultimate/High Performance scheme",
+
+            // Gaming & UI
+            ["TwGameBarTitle"] = "Disable Xbox Game Bar",
+            ["TwGameBarDesc"] = "Removes background overlay to save RAM",
+            ["TwTransparencyTitle"] = "Disable Window Transparency",
+            ["TwTransparencyDesc"] = "Speeds up Windows UI responsiveness",
+            ["TwMenuDelayTitle"] = "Reduce Menu Delay",
+            ["TwMenuDelayDesc"] = "Sets MenuShowDelay to 0 ms in the registry",
+
+            // Cleanup
+            ["TwCleanTempTitle"] = "Clean %TEMP% Folder",
+            ["TwCleanTempDesc"] = "Removes temporary system files",
+            ["TwCleanUpdateTitle"] = "Clean Windows Update Cache",
+            ["TwCleanUpdateDesc"] = "Frees up disk space in SoftwareDistribution"
         }
     };
 }

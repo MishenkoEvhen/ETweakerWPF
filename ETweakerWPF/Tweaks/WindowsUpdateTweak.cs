@@ -1,15 +1,16 @@
-﻿using ETweakerWPF.Core;
-using ETweakerWPF.Services;
+﻿using System.Diagnostics;
 using Microsoft.Win32;
+using ETweakerWPF.Core;
+using ETweakerWPF.Services;
 
 namespace ETweakerWPF.Tweaks;
 
 public sealed class WindowsUpdateTweak : TweakBase
 {
-    private const string PolicyPath = @"SOFTWARE\Policies\Microsoft\Windows\WindowsUpdate\AU";
-
     public WindowsUpdateTweak()
-        : base("Приостановить службу Windows Update", "Останавливает службу wuauserv и блокирует автообновление")
+        : base(
+            LocalizationService.Instance.Get("TwWinUpdateTitle"),
+            LocalizationService.Instance.Get("TwWinUpdateDesc"))
     {
         RefreshState();
     }
@@ -24,8 +25,8 @@ public sealed class WindowsUpdateTweak : TweakBase
 
         try
         {
-            using var key = Registry.LocalMachine.OpenSubKey(PolicyPath);
-            IsEnabled = key?.GetValue("NoAutoUpdate") is int val && val == 1;
+            using var key = Registry.LocalMachine.OpenSubKey(@"SYSTEM\CurrentControlSet\Services\wuauserv");
+            IsEnabled = key?.GetValue("Start") is int start && start == 4;
         }
         catch
         {
@@ -37,20 +38,35 @@ public sealed class WindowsUpdateTweak : TweakBase
     {
         if (!OperatingSystem.IsWindows()) return;
 
-        using (var key = Registry.LocalMachine.CreateSubKey(PolicyPath))
-        {
-            key.SetValue("NoAutoUpdate", IsEnabled ? 1 : 0, RegistryValueKind.DWord);
-        }
-
         if (IsEnabled)
         {
-            ProcessRunner.RunHidden("sc", "stop wuauserv");
-            ProcessRunner.RunHidden("sc", "config wuauserv start= disabled");
+            RunSc("stop wuauserv");
+            RunSc("config wuauserv start= disabled");
         }
         else
         {
-            ProcessRunner.RunHidden("sc", "config wuauserv start= demand");
-            ProcessRunner.RunHidden("sc", "start wuauserv");
+            RunSc("config wuauserv start= demand");
+            RunSc("start wuauserv");
+        }
+    }
+
+    private static void RunSc(string args)
+    {
+        try
+        {
+            using var process = Process.Start(new ProcessStartInfo
+            {
+                FileName = "sc.exe",
+                Arguments = args,
+                UseShellExecute = false,
+                CreateNoWindow = true,
+                WindowStyle = ProcessWindowStyle.Hidden
+            });
+            process?.WaitForExit(5000);
+        }
+        catch
+        {
+            // Игнорируем ошибки запуска sc
         }
     }
 }

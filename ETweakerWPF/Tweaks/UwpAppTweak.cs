@@ -10,7 +10,7 @@ public sealed class UwpAppTweak : TweakBase
     public bool IsInstalled { get; private set; }
 
     public UwpAppTweak(string displayName, string packageName, UwpService uwpService)
-        : base(displayName, $"Пакет: {packageName} (отметьте УДАЛ для удаления)")
+        : base(displayName, string.Format(LocalizationService.Instance.Get("UwpDescFormat"), packageName))
     {
         PackageName = packageName;
         _uwpService = uwpService;
